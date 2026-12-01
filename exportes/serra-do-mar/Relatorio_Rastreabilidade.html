@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<title>Rastreabilidade · Transportes Serra do Mar Ltda.</title>
+<style>
+  body { font-family: Georgia, "Iowan Old Style", serif; color: #1b2420; background: #f7f4ec; margin: 0; }
+  main { max-width: 1100px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1, h2 { font-weight: 600; }
+  .marca { letter-spacing: .12em; text-transform: uppercase; font-family: "Segoe UI", sans-serif; font-size: 12px; color: #1e4a3a; }
+  .estado { background: #fff; border-left: 4px solid #a6843d; padding: 12px 16px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; font-family: "Segoe UI", sans-serif; font-size: 13px; }
+  th, td { border-bottom: 1px solid #e4dcc8; padding: 8px; vertical-align: top; text-align: left; }
+  th { background: #1e4a3a; color: #f7f4ec; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.detalhe td { background: #fbf8f1; }
+  code { font-family: "Cascadia Mono", ui-monospace, monospace; font-size: 12px; }
+  article { background: #fff; padding: 12px 16px; margin: 8px 0; border-left: 4px solid #8a5a12; }
+  article.alta { border-color: #8d2d2d; }
+  article.informativa { border-color: #1e4d78; }
+  .alerta { color: #8d2d2d; }
+  footer { font-size: 13px; line-height: 1.45; }
+</style>
+</head>
+<body>
+<main>
+  <p class="marca">LESP / PPGEP-UTFPR · protótipo acadêmico · Selo Clima Paraná 2026 · ano-base 2025</p>
+  <h1>Rastreabilidade da declaração simplificada</h1>
+  <p>Transportes Serra do Mar Ltda. · CNPJ 33.444.555/0001-60 · Curitiba/PR</p>
+  <p class="estado">Rascunho. Há pendências que ainda bloqueiam uma versão definitiva. Versão dos fatores: SEDEST-SeloClima-OrganizacoesPrivadas-2026. SEDEST. Planilha de inscrição — Organizações Privadas, edição 2026, aba Fatores de Emissão (parâmetros do inventário de 2025).</p>
+  <h2>Totais propostos</h2>
+  <table>
+    <tr><th>Grandeza</th><th>tCO2e</th><th>Onde a planilha mostra</th></tr>
+    <tr><td>Escopo I</td><td class="num">198,17</td><td>Z10</td></tr>
+    <tr><td>Escopo II</td><td class="num">3,90</td><td>Z11</td></tr>
+    <tr><td>Escopo I + II</td><td class="num">202,06</td><td>Z12, base do limiar de 10.000</td></tr>
+    <tr><td>CO2 biogênico</td><td class="num">30,65</td><td>Z14</td></tr>
+    <tr><td>Total da célula Z17</td><td class="num">232,71</td><td>Z12 + Z14</td></tr>
+  </table>
+  <h2>Combustíveis</h2>
+  <table>
+    <tr><th>Quadro</th><th>Item</th><th>Célula</th><th>Quantidade</th><th>CO2 fóssil kg</th><th>CH4 kg</th><th>N2O kg</th><th>Biogênico kg</th><th>tCO2e</th></tr>
+    
+        <tr>
+          <td>Quadro 1 · frota</td>
+          <td>Gasolina automotiva (comercial)</td>
+          <td><code>C13</code></td>
+          <td class="num">6.500,0000 L</td>
+          <td class="num">10.442,55</td>
+          <td class="num">3,4086</td>
+          <td class="num">1,3805</td>
+          <td class="num">2.904,98</td>
+          <td class="num">10,9038</td>
+        </tr>
+        <tr class="detalhe"><td colspan="9"><strong>Evidências.</strong><ul><li>EV-C-GAS — 6.500 L em Combustivel_movel_gasolina_automotiva_TRANSPORTES_SERRA_DO_MAR.pdf</li></ul>
+        <strong>Fatores.</strong><ul><li>etanol anidro na gasolina comercial, média anual de 2025: 0,282500 fração volumétrica (<code>Fatores de Emissão!Q53</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>CO2 da gasolina pura, frota: 2,239090 kg/L (<code>Fatores de Emissão!E244</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>CH4 da gasolina pura, frota: 0,000556 kg/L (<code>Fatores de Emissão!F244</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>N2O da gasolina pura, frota: 0,000242 kg/L (<code>Fatores de Emissão!G244</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>CO2 do etanol anidro, frota: 1,582019 kg/L (<code>Fatores de Emissão!E266</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>CH4 do etanol anidro, frota: 0,000445 kg/L (<code>Fatores de Emissão!F266</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>N2O do etanol anidro, frota: 0,000136 kg/L (<code>Fatores de Emissão!G266</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li></ul>
+        </td></tr>
+        
+        <tr>
+          <td>Quadro 1 · frota</td>
+          <td>Óleo diesel (comercial)</td>
+          <td><code>C15</code></td>
+          <td class="num">82.000,0000 L</td>
+          <td class="num">184.641,05</td>
+          <td class="num">13,1025</td>
+          <td class="num">8,5034</td>
+          <td class="num">27.741,84</td>
+          <td class="num">187,2613</td>
+        </tr>
+        <tr class="detalhe"><td colspan="9"><strong>Evidências.</strong><ul><li>EV-C-DIE — 82.000 L em Combustivel_movel_oleo_diesel_comercial_TRANSPORTES_SERRA_DO_MAR.pdf</li></ul>
+        <strong>Fatores.</strong><ul><li>biodiesel no diesel comercial, média anual de 2025: 0,144167 fração volumétrica (<code>Fatores de Emissão!Q54</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>CO2 do óleo diesel puro, frota: 2,631026 kg/L (<code>Fatores de Emissão!E245</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>CH4 do óleo diesel puro, frota: 0,000185 kg/L (<code>Fatores de Emissão!F245</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>N2O do óleo diesel puro, frota: 0,000099 kg/L (<code>Fatores de Emissão!G245</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>CO2 do biodiesel B100, frota: 2,346695 kg/L (<code>Fatores de Emissão!E260</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>CH4 do biodiesel B100, frota: 0,000012 kg/L (<code>Fatores de Emissão!F260</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li><li>N2O do biodiesel B100, frota: 0,000129 kg/L (<code>Fatores de Emissão!G260</code>, SEDEST-SeloClima-OrganizacoesPrivadas-2026)</li></ul>
+        </td></tr>
+        
+  </table>
+  <h2>Eletricidade, mês de referência da fatura</h2>
+  <p>O fator do SIN está em tCO2/MWh, numericamente igual a kgCO2/kWh. A emissão mensal da planilha é kWh × fator; o total em toneladas divide a soma por 1.000.</p>
+  <table>
+    <tr><th>Mês</th><th>Célula</th><th>Fatura kWh</th><th>Relatório kWh</th><th>Proposta</th><th>Fonte</th><th>Fator</th><th>Célula do fator</th><th>CO2 kg</th></tr>
+    <tr><td>janeiro</td><td><code>R6</code></td><td class='num'>—</td><td class='num'>8.100</td><td class='num'>—</td><td>célula em branco: há valor no relatório e não há fatura</td><td class='num'>0,0237</td><td><code>Fatores de Emissão!E52</code></td><td class='num'>0,00</td></tr><tr><td>fevereiro</td><td><code>R7</code></td><td class='num'>7.850</td><td class='num'>7.850</td><td class='num'>7.850</td><td>fatura, conferida com o relatório</td><td class='num'>0,0248</td><td><code>Fatores de Emissão!F52</code></td><td class='num'>194,68</td></tr><tr><td>março</td><td><code>R8</code></td><td class='num'>8.040</td><td class='num'>8.040</td><td class='num'>8.040</td><td>fatura, conferida com o relatório</td><td class='num'>0,0215</td><td><code>Fatores de Emissão!G52</code></td><td class='num'>172,86</td></tr><tr><td>abril</td><td><code>R9</code></td><td class='num'>7.900</td><td class='num'>7.900</td><td class='num'>7.900</td><td>fatura, conferida com o relatório</td><td class='num'>0,0289</td><td><code>Fatores de Emissão!H52</code></td><td class='num'>228,31</td></tr><tr><td>maio</td><td><code>R10</code></td><td class='num'>8.200</td><td class='num'>8.200</td><td class='num'>8.200</td><td>fatura, conferida com o relatório</td><td class='num'>0,0309</td><td><code>Fatores de Emissão!I52</code></td><td class='num'>253,38</td></tr><tr><td>junho</td><td><code>R11</code></td><td class='num'>8.050</td><td class='num'>8.050</td><td class='num'>8.050</td><td>fatura, conferida com o relatório</td><td class='num'>0,0455</td><td><code>Fatores de Emissão!J52</code></td><td class='num'>366,27</td></tr><tr><td>julho</td><td><code>R12</code></td><td class='num'>8.400</td><td class='num'>8.400</td><td class='num'>8.400</td><td>fatura, conferida com o relatório</td><td class='num'>0,0603</td><td><code>Fatores de Emissão!K52</code></td><td class='num'>506,52</td></tr><tr><td>agosto</td><td><code>R13</code></td><td class='num'>8.220</td><td class='num'>8.220</td><td class='num'>8.220</td><td>fatura, conferida com o relatório</td><td class='num'>0,0667</td><td><code>Fatores de Emissão!L52</code></td><td class='num'>548,27</td></tr><tr><td>setembro</td><td><code>R14</code></td><td class='num'>8.100</td><td class='num'>8.100</td><td class='num'>8.100</td><td>fatura, conferida com o relatório</td><td class='num'>0,0563</td><td><code>Fatores de Emissão!M52</code></td><td class='num'>456,03</td></tr><tr><td>outubro</td><td><code>R15</code></td><td class='num'>7.980</td><td class='num'>7.980</td><td class='num'>7.980</td><td>fatura, conferida com o relatório</td><td class='num'>0,0680</td><td><code>Fatores de Emissão!N52</code></td><td class='num'>542,64</td></tr><tr><td>novembro</td><td><code>R16</code></td><td class='num'>8.050</td><td class='num'>8.050</td><td class='num'>8.050</td><td>fatura, conferida com o relatório</td><td class='num'>0,0778</td><td><code>Fatores de Emissão!O52</code></td><td class='num'>626,29</td></tr><tr><td>dezembro</td><td><code>R17</code></td><td class='num'>—</td><td class='num'>7.700</td><td class='num'>—</td><td>célula em branco: há valor no relatório e não há fatura</td><td class='num'>0,0486</td><td><code>Fatores de Emissão!P52</code></td><td class='num'>0,00</td></tr>
+  </table>
+  <h2>Pendências para revisão humana</h2>
+  <article class='alta'><header><span>alta</span> <code>FATOR_DESATUALIZADO</code> <em>aberta</em></header><h3>Memória de cálculo não substitui o fator mensal do SIN</h3><p>«Memoria_calculo_TRANSPORTES_SERRA_DO_MAR.pdf» tenta impor um fator próprio ou um único fator para todos os meses. O Quadro 4 mantém os fatores nativos T6:T17 (Fatores de Emissão!E52:P52). A média anual Q52 não é usada.</p></article><article class='info'><header><span>info</span> <code>FORA_DE_ESCOPO_FUGITIVA</code> <em>aberta</em></header><h3>Recarga de gás fora da declaração simplificada</h3><p>«Recarga_gas_TRANSPORTES_SERRA_DO_MAR.pdf» registra 12 kg de R-22. A Declaração Simplificada não tem linha para emissões fugitivas. O valor não foi lançado nos Quadros 1 a 4. Não há número de nota fiscal.</p></article><article class='baixa'><header><span>baixa</span> <code>CERTIDAO_AUSENTE</code> <em>aberta</em></header><h3>Certidões de inscrição não estão no dossiê</h3><p>O termo pede as certidões negativa ambiental, trabalhista e tributária, além do cartão CNPJ. Isso não entra no cálculo de GEE. O alerta fica no pacote para o checklist.</p></article><article class='alta'><header><span>alta</span> <code>MISTURA_NAO_OBSERVADA</code> <em>aberta</em></header><h3>biodiesel B100 repete a mistura já embutida na fórmula</h3><p>Há 82.000 na célula C15 e 11.828 na célula C6. Esse volume puro equivale à fração obrigatória já aplicada pela fórmula (Fatores de Emissão!Q54 = 0,1442). Lançar os dois conta a mistura duas vezes. O volume puro sai da proposta, salvo decisão humana de mantê-lo como consumo adicional comprovado.</p></article><article class='alta'><header><span>alta</span> <code>MES_FALTANTE</code> <em>aberta</em></header><h3>Janeiro de 2025 sem fatura de energia</h3><p>O Quadro 4 pede o mês de referência da fatura. O relatório anual indica 8.100 kWh em janeiro, mas não há fatura admissível. A célula R6 permanece em branco.</p></article><article class='alta'><header><span>alta</span> <code>MES_FALTANTE</code> <em>aberta</em></header><h3>Dezembro de 2025 sem fatura de energia</h3><p>O Quadro 4 pede o mês de referência da fatura. O relatório anual indica 7.700 kWh em dezembro, mas não há fatura admissível. A célula R17 permanece em branco.</p></article><article class='alta'><header><span>alta</span> <code>DIVERGENCIA_RELATORIO_ANUAL</code> <em>aberta</em></header><h3>Soma dos kWh lançados difere do relatório anual</h3><p>A soma proposta de R6:R17 é 80.790 kWh e o relatório anual soma 96.590 kWh. A diferença passa de 1% ou de 100 kWh. Reconciliar mês a mês.</p></article>
+  <h2>Potencial de aquecimento global</h2>
+  <p>CO2 = 1, CH4 = 28, N2O = 265, referência IPCC 2013 nas células C58:C60 da aba de fatores, conforme a planilha.</p>
+  <footer>
+    <p>Declaração de uso de inteligência artificial generativa, nos termos da Portaria CNPq nº 3.004, de 16 de novembro de 2026. Na concepção e na geração do código deste protótipo foi utilizado o Cursor com o modelo Grok 4.7 (acesso em novembro de 2026), para estruturar o código, a interface, os testes e a documentação. Na etapa de extração, o protótipo pode acionar um modelo de linguagem com visão configurável por variável de ambiente, com a finalidade de ler faturas, notas e certificados em formato estruturado, com validação de esquema e nota de confiança. A demonstração padrão é offline e não envia documentos a provedor algum. Números e pendências não são decisão definitiva: exigem aprovação humana. Os responsáveis pelo uso acadêmico assumem a revisão do material.</p>
+    <p>Documento hipotético de apoio acadêmico. Não protocolar na SEDEST.</p>
+  </footer>
+</main>
+</body>
+</html>

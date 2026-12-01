@@ -1,0 +1,13 @@
+Logos oficiais, copiados sem alteração.
+
+LESP
+  lesp-logo-official-rgba.png, lesp-logo-official-on-dark.png, lesp-symbol-official.png
+  Origem: arquivos oficiais do laboratório em /workspace/lesp/brand/src/
+
+CNPq
+  cnpq-marca-fundo-escuro.jpg — arquivo oficial "Logo para aplicação em fundo escuro", Jpeg (.jpg),
+    baixado de https://memoria.cnpq.br/documents/10157/17a980ed-6dd9-4648-9d69-9216869bd345
+    (página https://memoria.cnpq.br/marca-cnpq)
+  cnpq-marca-fundo-escuro.png — pré-visualização oficial da mesma página
+    (https://memoria.cnpq.br/image/image_gallery?uuid=44d9df8b-986b-412d-8600-55b223765cd0&groupId=10157)
+  Os arquivos SVG e o JPEG para fundo claro da mesma página não responderam de forma estável (404 ou falha de rede) no momento da coleta.

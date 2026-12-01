@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-modo="estatico">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Auditor de evidências · Selo Clima Paraná · LESP/UTFPR</title>
+  <meta name="description" content="Protótipo do LESP/PPGEP-UTFPR para auditoria de evidências da Declaração Simplificada do Selo Clima Paraná. Desenvolvido por Denilton da Conceição Fritz Junior e Nuria Armantina Silva del Aguila, com os Profs. Drs. Cassiano Moro Piekarski, Antonio Carlos de Francisco e Fabio Neves Puglieri, com apoio do CNPq." />
+  <link rel="icon" href="marca/lesp-symbol-official.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="framed">Protótipo desenvolvido por Denilton da Conceição Fritz Junior e Nuria Armantina Silva del Aguila, alunos do LESP/PPGEP, com os Profs. Drs. Cassiano Moro Piekarski, Antonio Carlos de Francisco e Fabio Neves Puglieri</div>
+  <header class="mast">
+    <div class="in">
+      <span class="logo"><img alt="LESP – Laboratório de Estudos em Sistemas Produtivos Sustentáveis" src="marca/lesp-logo-official-rgba.png" width="160" height="116" /></span>
+      <div>
+        <h1>Auditor de evidências · Selo Clima Paraná</h1>
+        <div class="kicker">LESP – Laboratório de Estudos em Sistemas Produtivos Sustentáveis · PPGEP/UTFPR Ponta Grossa</div>
+      </div>
+      <div class="right">
+        <span class="pill">Protótipo</span>
+        <p class="tagline">Declaração simplificada · Escopos 1 e 2 · ano-base 2025 · <span id="provedor">modo offline</span></p>
+      </div>
+    </div>
+  </header>
+  <nav class="modbar" aria-label="Seções da ferramenta">
+    <div class="in">
+      <button type="button" class="navbtn" data-go="inicio" aria-current="true"><span class="n">01</span><span class="tt">Demonstração</span></button>
+      <button type="button" class="navbtn" data-go="creditos"><span class="n">02</span><span class="tt">Créditos e apoio</span></button>
+    </div>
+  </nav>
+  <main id="app" class="wrap">
+    <p class="carregando">Carregando a demonstração…</p>
+  </main>
+  <section class="wrap creditos" id="creditos">
+    <h2>Autoria, financiamento e uso</h2>
+    <p class="lede">Este é um protótipo acadêmico desenvolvido por Denilton da Conceição Fritz Junior e Nuria Armantina Silva del Aguila, alunos do LESP/PPGEP, com os Profs. Drs. Cassiano Moro Piekarski, Antonio Carlos de Francisco e Fabio Neves Puglieri, no Laboratório de Estudos em Sistemas Produtivos Sustentáveis (LESP), vinculado ao Programa de Pós-Graduação em Engenharia de Produção (PPGEP) da Universidade Tecnológica Federal do Paraná (UTFPR), campus Ponta Grossa.</p>
+    <div class="cred">
+      <div>
+        <b>LESP</b>
+        <span>Laboratório de Estudos em Sistemas Produtivos Sustentáveis, onde o protótipo é concebido e desenvolvido.</span>
+      </div>
+      <div>
+        <b>PPGEP</b>
+        <span>Programa de Pós-Graduação em Engenharia de Produção da UTFPR, campus Ponta Grossa.</span>
+      </div>
+      <div>
+        <b>UTFPR</b>
+        <span>Universidade Tecnológica Federal do Paraná.</span>
+      </div>
+    </div>
+        <div class="apoio">
+      <div class="texto">
+        <p><b>Apoio.</b> Bolsa de Produtividade em Pesquisa do Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) do Prof. Dr. Cassiano Moro Piekarski, projeto «Framework para desenvolvimento e uso de sistemas de IA generativa na gestão de ESG», processo nº 315034/2026-2 (vigência 01/08/2026–31/07/2029).</p>
+        <p class="oficial">O presente trabalho foi realizado com apoio do CNPq, Conselho Nacional de Desenvolvimento Científico e Tecnológico – Brasil (processo nº 315034/2026-2).</p>
+      </div>
+    </div>
+    <div class="warnbox">
+      <p><b>Responsabilidade pelo uso.</b> Este protótipo oferece apoio metodológico à declaração simplificada de Escopos 1 e 2 do Selo Clima Paraná (organizações privadas, edição 2026, ano-base 2025). Ele não substitui a Comissão de Avaliação da SEDEST, não emite parecer de conformidade e não deve ser protocolado. Os documentos de exemplo são hipotéticos. Nada entra como número definitivo sem revisão humana. O LESP e a UTFPR não respondem pelo uso externo dos resultados.</p>
+    </div>
+  </section>
+  <footer class="foot">
+    <div class="in">
+      <div class="ftcols">
+        <div class="ftbrand">
+          <span class="ftlogo"><img alt="LESP" src="marca/lesp-logo-official-on-dark.png" width="191" height="139" /></span>
+          <b>LESP · PPGEP · UTFPR</b>
+          <span>Auditor de evidências da Declaração Simplificada do Selo Clima Paraná.</span>
+          <span>Desenvolvido por Denilton da Conceição Fritz Junior e Nuria Armantina Silva del Aguila, com os Profs. Drs. Cassiano Moro Piekarski, Antonio Carlos de Francisco e Fabio Neves Puglieri.</span>
+          <span>Apoio: CNPq, processo nº 315034/2026-2.</span>
+          <button type="button" class="ftlink" data-go="creditos">Créditos, instituições e agradecimento</button>
+        </div>
+        <div class="ftcol">
+          <b>Ferramenta</b>
+          <button type="button" data-go="inicio">Início da demonstração</button>
+          <button type="button" data-go="creditos">Créditos e apoio</button>
+          <a href="https://lesp-utfpr.github.io/apoio-esg-ia/">Ferramenta de apoio ESG com IA</a>
+        </div>
+        <div class="ftcol">
+          <b>Sessão e tema</b>
+          <button type="button" id="themeBtn"><span class="sun">Tema escuro</span><span class="moon">Tema claro</span></button>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="dados.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
