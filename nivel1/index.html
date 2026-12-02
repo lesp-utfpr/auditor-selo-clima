@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-modo="nivel1">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Auditor de evidências · Selo Clima Paraná · LESP/UTFPR</title>
+  <meta name="description" content="Ferramenta do LESP/PPGEP-UTFPR para auditoria de evidências da Declaração Simplificada do Selo Clima Paraná. Desenvolvido por Denilton da Conceição Fritz Junior e Nuria Armantina Silva del Aguila, com os Profs. Drs. Cassiano Moro Piekarski, Antonio Carlos de Francisco e Fabio Neves Puglieri, com apoio do CNPq." />
+  <link rel="icon" href="marca/lesp-symbol-official.png" type="image/png" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="framed">Protótipo desenvolvido por Denilton da Conceição Fritz Junior e Nuria Armantina Silva del Aguila, alunos do LESP/PPGEP, com os Profs. Drs. Cassiano Moro Piekarski, Antonio Carlos de Francisco e Fabio Neves Puglieri</div>
+  <header class="mast">
+    <div class="in">
+      <span class="logo"><img alt="LESP – Laboratório de Estudos em Sistemas Produtivos Sustentáveis" src="marca/lesp-logo-official-rgba.png" width="160" height="116" /></span>
+      <div>
+        <h1>Auditor de evidências · Selo Clima Paraná</h1>
+        <div class="kicker">LESP – Laboratório de Estudos em Sistemas Produtivos Sustentáveis · PPGEP/UTFPR Ponta Grossa</div>
+      </div>
+      <div class="right">
+        <span class="pill">Nível 1 · sem servidor</span>
+        <p class="tagline">Declaração simplificada · Escopos 1 e 2 · ano-base 2025 · tudo roda neste navegador</p>
+      </div>
+    </div>
+  </header>
+  <nav class="modbar" aria-label="Seções da ferramenta">
+    <div class="in">
+      <button type="button" class="navbtn" data-go="inicio" aria-current="true"><span class="n">01</span><span class="tt">Início</span></button>
+      <button type="button" class="navbtn" data-go="projeto" hidden><span class="n">02</span><span class="tt">Projeto aberto</span></button>
+      <button type="button" class="navbtn" data-go="como-usar"><span class="n">03</span><span class="tt">Como usar</span></button>
+      <button type="button" class="navbtn" data-go="creditos"><span class="n">04</span><span class="tt">Créditos e apoio</span></button>
+    </div>
+  </nav>
+  <main id="app" class="wrap">
+    <p class="carregando">Carregando…</p>
+    <noscript><p class="erro">Esta ferramenta precisa de JavaScript ativado. Nada é enviado a servidor.</p></noscript>
+  </main>
+  <section class="wrap comousar" id="como-usar">
+    <h2>Como usar</h2>
+    <ol>
+      <li><b>Crie o projeto</b> com razão social, CNPJ (conferimos os dígitos verificadores) e número de funcionários. O ano-base é 2025.</li>
+      <li><b>Carregue as evidências</b> na aba Evidências: faturas de energia, notas de combustível (PDF com texto ou XML da NF-e), relatório anual da distribuidora, I-REC e certidões. A leitura sem IA acontece no seu computador.</li>
+      <li><b>Arquivos sem leitura automática</b> (fotos, PDFs digitalizados) vão para «Copiar pedido»: copie o texto pronto, cole na IA que a organização já usa (Gemini/NotebookLM da conta UTFPR, ChatGPT institucional) com os arquivos, e cole aqui a tabela devolvida. Sem IA, preencha a mesma tabela à mão. Toda leitura por IA externa entra marcada como «revisar».</li>
+      <li><b>Revise as pendências</b>: aceite, rejeite ou escolha a correção. Cada decisão pede justificativa e fica registrada com data e nome de quem revisou.</li>
+      <li><b>Salve o projeto (.json)</b> sempre que parar. O arquivo fica com você; o site não guarda nada. Para continuar, use «Abrir projeto salvo».</li>
+      <li><b>Exporte</b> a planilha oficial preenchida, o relatório de rastreabilidade (imprima em PDF pelo navegador) e a declaração de uso de IA. Abra a planilha no Microsoft Excel, confira e salve antes de enviar pelo formulário da SEDEST.</li>
+    </ol>
+    <div class="privacidade">
+      <div><b>Sem servidor</b>Os arquivos são lidos neste navegador. Nada é enviado ao LESP, à UTFPR ou a terceiros por esta página.</div>
+      <div><b>IA só por escolha</b>A ferramenta não chama nenhuma IA. Se você usar uma, ela entra na declaração de uso de IA (Portaria CNPq nº 3.004/2026).</div>
+      <div><b>Decisão humana</b>Nada vira número definitivo sem uma pessoa revisar. Pendências críticas e altas bloqueiam a revisão final.</div>
+    </div>
+    <div class="warnbox"><p><b>Não substitui a SEDEST.</b> Esta ferramenta não substitui a Comissão de Avaliação da SEDEST, não emite parecer de conformidade e não garante aprovação nem pontuação no Selo Clima Paraná. A responsabilidade pelas informações enviadas é da organização declarante. Acima de 10.000 tCO2e nos Escopos 1 e 2 é exigida a Declaração Completa (Resolução SEDEST nº 54/2025), que esta ferramenta não preenche.</p></div>
+  </section>
+  <section class="wrap creditos" id="creditos">
+    <h2>Autoria, financiamento e uso</h2>
+    <p class="lede">Este é um protótipo acadêmico desenvolvido por Denilton da Conceição Fritz Junior e Nuria Armantina Silva del Aguila, alunos do LESP/PPGEP, com os Profs. Drs. Cassiano Moro Piekarski, Antonio Carlos de Francisco e Fabio Neves Puglieri, no Laboratório de Estudos em Sistemas Produtivos Sustentáveis (LESP), vinculado ao Programa de Pós-Graduação em Engenharia de Produção (PPGEP) da Universidade Tecnológica Federal do Paraná (UTFPR), campus Ponta Grossa.</p>
+    <div class="cred">
+      <div>
+        <b>LESP</b>
+        <span>Laboratório de Estudos em Sistemas Produtivos Sustentáveis, onde o protótipo é concebido e desenvolvido.</span>
+      </div>
+      <div>
+        <b>PPGEP</b>
+        <span>Programa de Pós-Graduação em Engenharia de Produção da UTFPR, campus Ponta Grossa.</span>
+      </div>
+      <div>
+        <b>UTFPR</b>
+        <span>Universidade Tecnológica Federal do Paraná.</span>
+      </div>
+    </div>
+        <div class="apoio">
+      <div class="texto">
+        <p><b>Apoio.</b> Bolsa de Produtividade em Pesquisa do Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) do Prof. Dr. Cassiano Moro Piekarski, projeto «Framework para desenvolvimento e uso de sistemas de IA generativa na gestão de ESG», processo nº 315034/2026-2 (vigência 01/08/2026–31/07/2029).</p>
+        <p class="oficial">O presente trabalho foi realizado com apoio do CNPq, Conselho Nacional de Desenvolvimento Científico e Tecnológico – Brasil (processo nº 315034/2026-2).</p>
+      </div>
+    </div>
+    <div class="warnbox">
+      <p><b>Responsabilidade pelo uso.</b> Esta ferramenta oferece apoio metodológico à declaração simplificada de Escopos 1 e 2 do Selo Clima Paraná (organizações privadas, edição 2026, ano-base 2025). Ela não substitui a Comissão de Avaliação da SEDEST e não emite parecer de conformidade. Os documentos de exemplo são hipotéticos e não devem ser protocolados. Nada entra como número definitivo sem revisão humana. O LESP e a UTFPR não respondem pelo uso externo dos resultados.</p>
+    </div>
+  </section>
+  <footer class="foot">
+    <div class="in">
+      <div class="ftcols">
+        <div class="ftbrand">
+          <span class="ftlogo"><img alt="LESP" src="marca/lesp-logo-official-on-dark.png" width="191" height="139" /></span>
+          <b>LESP · PPGEP · UTFPR</b>
+          <span>Auditor de evidências da Declaração Simplificada do Selo Clima Paraná.</span>
+          <span>Desenvolvido por Denilton da Conceição Fritz Junior e Nuria Armantina Silva del Aguila, com os Profs. Drs. Cassiano Moro Piekarski, Antonio Carlos de Francisco e Fabio Neves Puglieri.</span>
+          <span>Apoio: CNPq, processo nº 315034/2026-2.</span>
+          <button type="button" class="ftlink" data-go="creditos">Créditos, instituições e agradecimento</button>
+        </div>
+        <div class="ftcol">
+          <b>Ferramenta</b>
+          <button type="button" data-go="inicio">Início</button>
+          <button type="button" data-go="como-usar">Como usar</button>
+          <button type="button" data-go="creditos">Créditos e apoio</button>
+          <a href="https://lesp-utfpr.github.io/apoio-esg-ia/">Ferramenta de apoio ESG com IA</a>
+        </div>
+        <div class="ftcol">
+          <b>Sessão e tema</b>
+          <button type="button" id="themeBtn"><span class="sun">Tema escuro</span><span class="moon">Tema claro</span></button>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- Bibliotecas locais (sem CDN). pdf.js e o modelo da planilha são carregados sob demanda. -->
+  <script src="vendor/jszip.min.js"></script>
+  <script src="motor/base-fatores.js"></script>
+  <script src="motor/casos-demo.js"></script>
+  <script src="motor/logo-relatorio.js"></script>
+  <script src="motor/util.js"></script>
+  <script src="motor/regras.js"></script>
+  <script src="motor/leitura.js"></script>
+  <script src="motor/ia-externa.js"></script>
+  <script src="motor/planilha.js"></script>
+  <script src="motor/projeto.js"></script>
+  <script src="motor/relatorio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

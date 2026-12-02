@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><NFe><infNFe Id="NFe41250511444777000161550010000123451000123459" versao="4.00">
+<ide><cUF>41</cUF><natOp>VENDA DE COMBUSTIVEL</natOp><mod>55</mod><serie>1</serie><nNF>12345</nNF><dhEmi>2025-05-14T10:20:00-03:00</dhEmi></ide>
+<emit><CNPJ>11444777000161</CNPJ><xNome>POSTO HIPOTETICO DOS CAMPOS LTDA (EXEMPLO)</xNome></emit>
+<dest><CNPJ>45678912000155</CNPJ><xNome>Cerâmica Modelo dos Campos Ltda.</xNome></dest>
+<det nItem="1"><prod><cProd>01</cProd><xProd>OLEO DIESEL B S10</xProd><NCM>27101921</NCM><CFOP>5656</CFOP><uCom>L</uCom><qCom>850.0000</qCom><vUnCom>6.1900000000</vUnCom>
+<comb><cProdANP>820101034</cProdANP><descANP>OLEO DIESEL B S10 - COMUM</descANP><UFCons>PR</UFCons></comb></prod></det>
+<det nItem="2"><prod><cProd>77</cProd><xProd>ARLA 32 BALDE 20L</xProd><NCM>31021010</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>2.0000</qCom></prod></det>
+</infNFe></NFe></nfeProc>

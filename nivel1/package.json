@@ -1,0 +1,14 @@
+{
+  "name": "auditor-selo-clima-nivel1",
+  "version": "2026.12.0",
+  "private": true,
+  "description": "Auditor de evidências · Selo Clima Paraná · Nível 1 (site estático, sem servidor). LESP/PPGEP-UTFPR.",
+  "scripts": {
+    "test": "node --test testes/*.test.js",
+    "test:xlsx": "python3 testes/verificar_xlsx.py",
+    "test:e2e": "node testes/e2e.js"
+  },
+  "devDependencies": {
+    "playwright": "1.64.1"
+  }
+}

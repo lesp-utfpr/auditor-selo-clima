@@ -1,0 +1,10 @@
+Logos oficiais do LESP, copiados sem alteração.
+
+  lesp-logo-official-rgba.png, lesp-logo-official-on-dark.png, lesp-symbol-official.png
+  Origem: arquivos oficiais do laboratório.
+
+O relatório de rastreabilidade embute uma cópia redimensionada (280 px de largura,
+mesmas proporções e cores) de lesp-logo-official-rgba.png, para funcionar fora do site.
+
+Tipografia: Barlow, Barlow Condensed e Barlow Semi Condensed (SIL Open Font License 1.1),
+em vendor/fontes/, servidas localmente.
